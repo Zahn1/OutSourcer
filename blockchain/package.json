@@ -1,0 +1,17 @@
+{
+  "name": "workrate-blockchain",
+  "version": "1.0.0",
+  "description": "WorkRate decentralized freelance escrow marketplace - Blockchain layer",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "node": "npx hardhat node",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  }
+}
