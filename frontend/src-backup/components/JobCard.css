@@ -1,0 +1,29 @@
+.job-card {
+  background: #161b22; border: 1px solid #2a3142; border-radius: 10px;
+  padding: 20px; transition: border-color 200ms;
+}
+.job-card:hover { border-color: #3d4a60; }
+.job-title-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 6px; }
+.job-title { font-size: 15px; font-weight: 700; color: #e8ecf0; }
+.job-desc { font-size: 13px; color: #8892a4; line-height: 1.5; }
+.job-meta { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 14px 0; padding-bottom: 14px; border-bottom: 1px solid #2a3142; }
+.meta-item { display: flex; flex-direction: column; gap: 2px; }
+.meta-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #525c6e; }
+.meta-value { font-size: 13px; color: #e8ecf0; }
+.meta-value.accent { color: #00e676; font-weight: 700; }
+.meta-value.mono { font-family: monospace; font-size: 12px; color: #8892a4; }
+.approval-row { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+.approval-dot { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #525c6e; }
+.approval-dot.done { color: #00e676; }
+.sep { color: #525c6e; font-size: 12px; }
+.approval-result { font-size: 12px; color: #525c6e; }
+.approval-result.done { color: #00e676; }
+.job-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.badge { display: inline-flex; align-items: center; font-size: 11px; font-weight: 700;
+  text-transform: uppercase; padding: 3px 10px; border-radius: 100px; letter-spacing: 0.06em; }
+.badge-open       { background: rgba(0,229,255,0.12);  color: #00e5ff; }
+.badge-accepted   { background: rgba(255,145,0,0.12);  color: #ff9100; }
+.badge-in-progress { background: rgba(124,77,255,0.12); color: #7c4dff; }
+.badge-completed  { background: rgba(0,230,118,0.12);  color: #00e676; }
+.badge-paid       { background: rgba(0,230,118,0.2);   color: #00e676; }
+.badge-disputed   { background: rgba(255,23,68,0.12);  color: #ff1744; }
